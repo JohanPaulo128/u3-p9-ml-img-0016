@@ -8,7 +8,7 @@
 
 ## TERMINAL
 ## Resumen de etiquetas iniciales 
-![alt text](image-2.png)
+![alt text](image-7.png)
 
 ## Resultado tras el entrenamiento
 ![alt text](image-3.png)
