@@ -6,6 +6,7 @@ import seaborn as sns
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.semi_supervised import SelfTrainingClassifier
 from sklearn.preprocessing import StandardScaler
+print("Johan Paulo Aros NC 0016")
 os.makedirs("datos", exist_ok=True)
 np.random.seed(42)
 
