@@ -14,7 +14,7 @@
 ![alt text](image-3.png)
 
 ## Fraudes descubiertos automaticamente
-![alt text](image-4.png)
+![alt text](image-6.png)
 
 ## Datos, transacciones.csv
 ![alt text](image-5.png)

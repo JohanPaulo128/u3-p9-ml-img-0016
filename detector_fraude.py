@@ -87,3 +87,4 @@ axes[1].set_ylabel("Monto de Transacción ($ USD)")
 
 plt.tight_layout()
 plt.show()
+print("Johan Paulo Aros Reveles NC 0016")
