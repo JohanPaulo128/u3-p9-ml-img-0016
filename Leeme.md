@@ -1,5 +1,7 @@
 # Johan Paulo Aros NC 0016
 ## Imagenes o graficas
+## Imagen fraudes bancarios
+![alt text](image-8.png)
 ## Datos iniciales
 ![alt text](image.png)
 
